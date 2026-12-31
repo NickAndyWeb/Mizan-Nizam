@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 849 264" width="849" height="264" role="img" font-family="'Noto Naskh Arabic', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" text-anchor="middle">
+<title>Layout 11: No middle columns</title>
+<rect width="100%" height="100%" rx="10" fill="#eceff2"/>
+<rect x="14" y="14" width="56" height="56" rx="7" fill="#e7e1fa" stroke="#c4ccd4"/>
+<text x="42" y="52" font-size="25" fill="#4a3591">٫</text>
+<text x="25" y="31" font-size="14" fill="#8a3b12">٬</text>
+<text x="59" y="64" font-size="14" fill="#0b5c55">٪</text>
+<rect x="74" y="14" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="102" y="52" font-size="25" fill="#1f2328">ص</text>
+<text x="119" y="64" font-size="14" fill="#0b5c55">ﷺ</text>
+<rect x="134" y="14" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="162" y="52" font-size="25" fill="#1f2328">ش</text>
+<rect x="194" y="14" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="254" y="14" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="314" y="14" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="374" y="14" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="434" y="14" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="494" y="14" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="522" y="52" font-size="25" fill="#1f2328">ى</text>
+<text x="505" y="31" font-size="14" fill="#8a3b12">ئ</text>
+<rect x="554" y="14" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="582" y="52" font-size="25" fill="#1f2328">ض</text>
+<rect x="614" y="14" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="642" y="52" font-size="25" fill="#1f2328">خ</text>
+<rect x="674" y="14" width="56" height="56" rx="7" fill="#d5efec" stroke="#c4ccd4"/>
+<text x="702" y="52" font-size="25" fill="#0b5c55">ـُ</text>
+<text x="685" y="31" font-size="17" fill="#8a3b12">ـٌ</text>
+<rect x="734" y="14" width="56" height="56" rx="7" fill="#d5efec" stroke="#c4ccd4"/>
+<text x="762" y="52" font-size="25" fill="#0b5c55">ـْ</text>
+<text x="745" y="31" font-size="17" fill="#8a3b12">ـّ</text>
+<rect x="104" y="74" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="132" y="112" font-size="25" fill="#1f2328">س</text>
+<rect x="164" y="74" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="192" y="112" font-size="25" fill="#1f2328">ق</text>
+<rect x="224" y="74" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="252" y="112" font-size="25" fill="#1f2328">ب</text>
+<rect x="284" y="74" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="312" y="112" font-size="25" fill="#1f2328">ر</text>
+<text x="295" y="91" font-size="14" fill="#8a3b12">ز</text>
+<rect x="344" y="74" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="404" y="74" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="464" y="74" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="492" y="112" font-size="25" fill="#1f2328">أ</text>
+<text x="475" y="91" font-size="14" fill="#8a3b12">ء</text>
+<rect x="524" y="74" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="552" y="112" font-size="25" fill="#1f2328">و</text>
+<text x="535" y="91" font-size="14" fill="#8a3b12">ؤ</text>
+<rect x="584" y="74" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="612" y="112" font-size="25" fill="#1f2328">ه</text>
+<rect x="644" y="74" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="672" y="112" font-size="25" fill="#1f2328">ح</text>
+<rect x="704" y="74" width="56" height="56" rx="7" fill="#d5efec" stroke="#c4ccd4"/>
+<text x="732" y="112" font-size="25" fill="#0b5c55">ـَ</text>
+<text x="715" y="91" font-size="17" fill="#8a3b12">ـً</text>
+<rect x="764" y="74" width="56" height="56" rx="7" fill="#d5efec" stroke="#c4ccd4"/>
+<text x="792" y="112" font-size="25" fill="#0b5c55">ـِ</text>
+<text x="775" y="91" font-size="17" fill="#8a3b12">ـٍ</text>
+<rect x="119" y="134" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="147" y="172" font-size="25" fill="#1f2328">ك</text>
+<rect x="179" y="134" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="207" y="172" font-size="25" fill="#1f2328">م</text>
+<rect x="239" y="134" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="267" y="172" font-size="25" fill="#1f2328">ن</text>
+<rect x="299" y="134" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<path d="M321 186h12" stroke="#1f2328" stroke-width="2"/>
+<text x="327" y="172" font-size="25" fill="#1f2328">ل</text>
+<text x="344" y="184" font-size="14" fill="#0b5c55">ﷲ</text>
+<rect x="359" y="134" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="419" y="134" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="479" y="134" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<path d="M501 186h12" stroke="#1f2328" stroke-width="2"/>
+<text x="507" y="172" font-size="25" fill="#1f2328">ا</text>
+<text x="490" y="151" font-size="14" fill="#8a3b12">إ</text>
+<rect x="539" y="134" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="567" y="172" font-size="25" fill="#1f2328">ي</text>
+<rect x="599" y="134" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="627" y="172" font-size="25" fill="#1f2328">ت</text>
+<text x="610" y="151" font-size="14" fill="#8a3b12">ث</text>
+<rect x="659" y="134" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="687" y="172" font-size="25" fill="#1f2328">ع</text>
+<text x="670" y="151" font-size="14" fill="#8a3b12">غ</text>
+<rect x="719" y="134" width="56" height="56" rx="7" fill="#ffffff" stroke="#c4ccd4"/>
+<text x="747" y="172" font-size="25" fill="#1f2328">آ</text>
+<text x="730" y="151" font-size="17" fill="#8a3b12">ـٓ</text>
+<rect x="779" y="134" width="56" height="56" rx="7" fill="#d5efec" stroke="#c4ccd4"/>
+<text x="807" y="172" font-size="25" fill="#0b5c55">ـٰ</text>
+<text x="790" y="151" font-size="14" fill="#8a3b12">ٱ</text>
+<rect x="89" y="194" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="117" y="232" font-size="25" fill="#1f2328">ط</text>
+<text x="100" y="211" font-size="14" fill="#8a3b12">ظ</text>
+<rect x="149" y="194" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="177" y="232" font-size="25" fill="#1f2328">ج</text>
+<text x="194" y="244" font-size="14" fill="#0b5c55">ﷻ</text>
+<rect x="209" y="194" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="237" y="232" font-size="25" fill="#1f2328">ذ</text>
+<rect x="269" y="194" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="297" y="232" font-size="25" fill="#1f2328">ف</text>
+<rect x="329" y="194" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="357" y="232" font-size="25" fill="#1f2328">د</text>
+<rect x="389" y="194" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="449" y="194" width="56" height="56" rx="7" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="509" y="194" width="56" height="56" rx="7" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="537" y="232" font-size="25" fill="#1f2328">ة</text>
+<rect x="569" y="194" width="56" height="56" rx="7" fill="#fde6cf" stroke="#c4ccd4"/>
+<text x="597" y="232" font-size="25" fill="#85450c">،</text>
+<text x="580" y="211" font-size="14" fill="#8a3b12">؛</text>
+<rect x="629" y="194" width="56" height="56" rx="7" fill="#fde6cf" stroke="#c4ccd4"/>
+<text x="657" y="232" font-size="25" fill="#85450c">.</text>
+<text x="640" y="211" font-size="14" fill="#8a3b12">:</text>
+<text x="674" y="244" font-size="14" fill="#0b5c55">…</text>
+<rect x="689" y="194" width="56" height="56" rx="7" fill="#fde6cf" stroke="#c4ccd4"/>
+<text x="717" y="232" font-size="25" fill="#85450c">؟</text>
+<text x="700" y="211" font-size="14" fill="#8a3b12">!</text>
+</svg>

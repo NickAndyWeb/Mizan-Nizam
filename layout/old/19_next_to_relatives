@@ -1,0 +1,69 @@
+// Mizan Nizam (ميزان نظام), layout 19: next to relatives.
+// 13 December 2026 · proposal, never released.
+// ث under ت, ظ next to ط, the hamza forms in a chain.
+// Discarded because the rule was not clean: غ and ز only filled the places that were left.
+// The story of all the layouts is in docs/EVOLUTION.md. The current layout is layout/mizan_nizam.
+// Levels in each key: 1 plain, 2 Shift, 3 AltGr, 4 AltGr+Shift.
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    name[Group1] = "Arabic (Mizan Nizam, old layout 19)";
+    key.type[Group1] = "FOUR_LEVEL";
+
+    // Number row
+    key <TLDE> { [ U066B, U066C, Arabic_percent ] };
+    key <AE01> { [ Arabic_1, 1, parenleft, UFD3F ] };
+    key <AE02> { [ Arabic_2, 2, parenright, UFD3E ] };
+    key <AE03> { [ Arabic_3, 3, bracketleft ] };
+    key <AE04> { [ Arabic_4, 4, bracketright ] };
+    key <AE05> { [ Arabic_5, 5, guillemotleft ] };
+    key <AE06> { [ Arabic_6, 6, guillemotright ] };
+    key <AE07> { [ Arabic_7, 7, quotedbl ] };
+    key <AE08> { [ Arabic_8, 8, apostrophe ] };
+    key <AE09> { [ Arabic_9, 9, minus ] };
+    key <AE10> { [ Arabic_0, 0, slash ] };
+    key <AE11> { [ Arabic_ghain ] };
+    key <AE12> { [ Arabic_hamzaonyeh ] };
+
+    // Top row
+    key <AD01> { [ Arabic_jeem, NoSymbol, UFDFB ] };
+    key <AD02> { [ Arabic_alefmaksura, NoSymbol, U0670 ] };
+    key <AD03> { [ Arabic_hamzaonalef, NoSymbol, U0671, U0653 ] };
+    key <AD04> { [ Arabic_ain ] };
+    key <AD05> { [ Arabic_seen, NoSymbol, Arabic_sukun ] };
+    key <AD06> { [ Arabic_sheen, NoSymbol, Arabic_shadda ] };
+    key <AD07> { [ Arabic_beh ] };
+    key <AD08> { [ Arabic_ra ] };
+    key <AD09> { [ Arabic_hah ] };
+    key <AD10> { [ Arabic_tah ] };
+    key <AD11> { [ Arabic_zah ] };
+    key <AD12> { [ Arabic_hamza ] };
+
+    // Home row
+    key <AC01> { [ Arabic_teh ] };
+    key <AC02> { [ Arabic_yeh, NoSymbol, Arabic_kasra, Arabic_kasratan ] };
+    key <AC03> { [ Arabic_alef, Arabic_maddaonalef, Arabic_fatha, Arabic_fathatan ] };
+    key <AC04> { [ Arabic_kaf ] };
+    key <AC05> { [ Arabic_qaf ] };
+    key <AC06> { [ Arabic_feh ] };
+    key <AC07> { [ Arabic_noon ] };
+    key <AC08> { [ Arabic_lam, NoSymbol, UFDF2 ] };
+    key <AC09> { [ Arabic_meem ] };
+    key <AC10> { [ Arabic_waw, Arabic_hamzaonwaw, Arabic_damma, Arabic_dammatan ] };
+    key <AC11> { [ Arabic_hamzaunderalef ] };
+    key <BKSL> { [ Arabic_zain, VoidSymbol, VoidSymbol, VoidSymbol ] };
+
+    // Bottom row
+    key <LSGT> { [ Arabic_theh, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AB01> { [ Arabic_dad ] };
+    key <AB02> { [ Arabic_sad, NoSymbol, UFDFA ] };
+    key <AB03> { [ Arabic_tehmarbuta ] };
+    key <AB04> { [ Arabic_ha ] };
+    key <AB05> { [ Arabic_khah ] };
+    key <AB06> { [ Arabic_thal ] };
+    key <AB07> { [ Arabic_dal ] };
+    key <AB08> { [ Arabic_comma, Arabic_semicolon ] };
+    key <AB09> { [ period, colon, ellipsis ] };
+    key <AB10> { [ Arabic_question_mark, exclam ] };
+
+    include "level3(ralt_switch)"
+};

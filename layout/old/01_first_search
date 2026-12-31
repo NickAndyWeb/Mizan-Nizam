@@ -1,0 +1,69 @@
+// Mizan Nizam (ميزان نظام), layout 01: first search.
+// 10 December 2026 · draft.
+// The first result of the optimizer: letters only.
+// Replaced because the effort model was too simple: all eight resting keys cost the same, little fingers included.
+// The story of all the layouts is in docs/EVOLUTION.md. The current layout is layout/mizan_nizam.
+// Levels in each key: 1 plain, 2 Shift, 3 AltGr, 4 AltGr+Shift.
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    name[Group1] = "Arabic (Mizan Nizam, old layout 01)";
+    key.type[Group1] = "FOUR_LEVEL";
+
+    // Number row
+    key <TLDE> { [ Arabic_maddaonalef ] };
+    key <AE01> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE02> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE03> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE04> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE05> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE06> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE07> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE08> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE09> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE10> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE11> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AE12> { [ VoidSymbol, VoidSymbol, VoidSymbol, VoidSymbol ] };
+
+    // Top row
+    key <AD01> { [ Arabic_sad ] };
+    key <AD02> { [ Arabic_qaf ] };
+    key <AD03> { [ Arabic_hamzaonalef ] };
+    key <AD04> { [ Arabic_ha ] };
+    key <AD05> { [ Arabic_jeem ] };
+    key <AD06> { [ Arabic_hamza ] };
+    key <AD07> { [ Arabic_beh ] };
+    key <AD08> { [ Arabic_ra ] };
+    key <AD09> { [ Arabic_seen ] };
+    key <AD10> { [ Arabic_tah ] };
+    key <AD11> { [ Arabic_theh ] };
+    key <AD12> { [ Arabic_hamzaonwaw ] };
+
+    // Home row
+    key <AC01> { [ Arabic_yeh ] };
+    key <AC02> { [ Arabic_meem ] };
+    key <AC03> { [ Arabic_alef ] };
+    key <AC04> { [ Arabic_kaf ] };
+    key <AC05> { [ Arabic_ain ] };
+    key <AC06> { [ Arabic_feh ] };
+    key <AC07> { [ Arabic_teh ] };
+    key <AC08> { [ Arabic_noon ] };
+    key <AC09> { [ Arabic_lam ] };
+    key <AC10> { [ Arabic_waw ] };
+    key <AC11> { [ Arabic_hamzaunderalef ] };
+    key <BKSL> { [ Arabic_hamzaonyeh, VoidSymbol, VoidSymbol, VoidSymbol ] };
+
+    // Bottom row
+    key <LSGT> { [ Arabic_zah, VoidSymbol, VoidSymbol, VoidSymbol ] };
+    key <AB01> { [ Arabic_alefmaksura ] };
+    key <AB02> { [ Arabic_sheen ] };
+    key <AB03> { [ Arabic_tehmarbuta ] };
+    key <AB04> { [ Arabic_hah ] };
+    key <AB05> { [ Arabic_ghain ] };
+    key <AB06> { [ Arabic_dad ] };
+    key <AB07> { [ Arabic_dal ] };
+    key <AB08> { [ Arabic_thal ] };
+    key <AB09> { [ Arabic_khah ] };
+    key <AB10> { [ Arabic_zain ] };
+
+    include "level3(ralt_switch)"
+};
